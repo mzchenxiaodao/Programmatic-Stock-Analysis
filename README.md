@@ -135,7 +135,16 @@ tabs (UI) → services (业务) → repositories / integrations (数据)
 - **[小米 MiMo](https://mimodel.xiaomi.com/)** — 提供 MiMo 大模型 API
 - **[SiliconFlow](https://siliconflow.cn/)** — 提供多种开源模型 API
 
-感谢以上平台为开发者提供的免费额度和开放接口。
+感谢以上平台为开发者提供的免费额度和开放接口，让个人开发者也能用上高质量的行情数据和 AI 能力。
+
+特别感谢东方财富和腾讯财经提供的免费实时行情接口，是本项目数据能力的基石；感谢百度千帆、DeepSeek、火山方舟等 AI 平台的免费额度，让更多用户可以零成本体验 AI 股票分析。
+
+如果本项目对你有帮助，欢迎 Star 支持！
+
+## 联系方式
+
+- 邮箱：2162973368@qq.com
+- GitHub：[@mzchenxiaodao](https://github.com/mzchenxiaodao)
 
 ## License
 
